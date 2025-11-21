@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Godrej's Aurum – Ultra Luxury Residences, Koregaon Park</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Godrej's Aurum – ultra luxury 3 & 4 BHK residences on South Main Road, Koregaon Park, Pune. Twin towers, chauffeur service, chef on call, daycare, EV charging, designer interiors and centralized AC."
+  />
+
+  <!-- Elegant Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lora:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    :root {
+      --bg-main: #050509;
+      --bg-alt: #0b0b11;
+      --gold: #d1b26b;
+      --gold-soft: rgba(209, 178, 107, 0.16);
+      --text-main: #f7f3ea;
+      --text-muted: #a7a4b2;
+      --border-soft: rgba(255, 255, 255, 0.06);
+      --radius-lg: 26px;
+      --radius-xl: 32px;
+      --shadow-soft: 0 40px 90px rgba(0, 0, 0, 0.8);
+      --nav-height: 82px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Lora", serif;
+      background: radial-gradient(circle at top, #15151f 0, #050509 55%);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+
+    .page {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #1b1b24 0, #050509 55%);
+      color: var(--text-main);
+    }
+
+    .container {
+      width: min(1180px, 100% - 40px);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(20px);
+      background: linear-gradient(to bottom, rgba(5, 5, 9, 0.96), rgba(5, 5, 9, 0.8), transparent);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav {
+      height: var(--nav-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      letter-spacing: 0.16em;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Playfair Display", serif;
+      font-weight: 600;
+      font-size: 1.15rem;
+    }
+
+    .brand span {
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 4px;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), #fff3c7);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      background: radial-gradient(circle at top left, rgba(209, 178, 107, 0.18), transparent 55%);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .nav-cta span {
+      font-size: 1.2rem;
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 40px 0 80px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.1fr);
+      gap: 42px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.23em;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-family: "Playfair Display", serif;
+      font-weight: 500;
+      font-size: clamp(2.6rem, 3.6vw, 3.2rem);
+      line-height: 1.08;
+      margin-bottom: 18px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(120deg, var(--gold), #fff9d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 30rem;
+      line-height: 1.6;
+      margin-bottom: 26px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .badge {
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      padding: 7px 14px;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      background: linear-gradient(135deg, rgba(209, 178, 107, 0.06), transparent);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: linear-gradient(120deg, var(--gold), #f5e1a3);
+      color: #1c1406;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+    }
+
+    .btn-ghost {
+      padding: 11px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: transparent;
+      color: var(--text-main);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      cursor: pointer;
+    }
+
+    .hero-meta {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .hero-image-wrap {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(209, 178, 107, 0.35);
+      background: radial-gradient(circle at top, rgba(209, 178, 107, 0.18), transparent 60%);
+    }
+
+    .hero-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-tag {
+      position: absolute;
+      left: 26px;
+      bottom: 24px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: rgba(5, 5, 9, 0.78);
+      border: 1px solid rgba(209, 178, 107, 0.8);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--gold);
+      box-shadow: 0 0 14px rgba(209, 178, 107, 0.9);
+    }
+
+    /* Section Base */
+
+    section {
+      padding: 40px 0 80px;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.8rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .section-sub {
+      max-width: 22rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Residences */
+
+    .residences {
+      background: radial-gradient(circle at top, #15151f 0, #050509 55%);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .residences-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 26px;
+    }
+
+    .res-card {
+      padding: 24px 22px 26px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-soft);
+      background: radial-gradient(circle at top left, rgba(209, 178, 107, 0.12), rgba(11, 11, 17, 0.96));
+      box-shadow: 0 26px 70px rgba(0, 0, 0, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .res-card::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      pointer-events: none;
+    }
+
+    .res-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .res-name {
+      font-family: "Playfair Display", serif;
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+    }
+
+    .res-tagline {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .res-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      font-size: 0.86rem;
+      margin-bottom: 20px;
+    }
+
+    .res-meta span {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 4px;
+    }
+
+    .res-meta strong {
+      font-size: 0.98rem;
+      color: var(--text-main);
+    }
+
+    .res-price {
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    .res-price strong {
+      font-size: 1.1rem;
+      color: var(--gold);
+    }
+
+    .res-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .res-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    /* Amenities */
+
+    .amenities {
+      background: linear-gradient(to bottom, #050509 0, #050509 45%, #000000 100%);
+    }
+
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .amenity-card {
+      padding: 18px 18px 20px;
+      border-radius: 20px;
+      border: 1px solid rgba(75, 72, 88, 0.9);
+      background: radial-gradient(circle at top left, rgba(209, 178, 107, 0.08), rgba(7, 6, 12, 0.96));
+      font-size: 0.88rem;
+      line-height: 1.55;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .amenity-chip {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .amenity-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.02rem;
+      margin-bottom: 4px;
+    }
+
+    .amenity-card::after {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 120px;
+      height: 120px;
+      border-radius: 999px;
+      border: 1px solid rgba(209, 178, 107, 0.2);
+    }
+
+    /* Highlight strip */
+
+    .highlight-strip {
+      margin-top: 40px;
+      padding: 14px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(209, 178, 107, 0.4);
+      background: radial-gradient(circle at left, rgba(209, 178, 107, 0.18), rgba(5, 5, 9, 0.96));
+      font-size: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .highlight-strip span {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+    }
+
+    /* Gallery / Location */
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .gallery-card {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid rgba(209, 178, 107, 0.35);
+      background: radial-gradient(circle at top, rgba(209, 178, 107, 0.2), rgba(5, 5, 9, 0.95));
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .gallery-card img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-caption {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.19em;
+      background: rgba(5, 5, 9, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .location-card {
+      padding: 22px 22px 24px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-soft);
+      background: radial-gradient(circle at top left, rgba(209, 178, 107, 0.12), rgba(9, 8, 15, 0.96));
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .location-card ul {
+      list-style: none;
+      margin-top: 14px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .location-card li {
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 16px;
+    }
+
+    .location-card li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--gold);
+    }
+
+    /* Contact */
+
+    .contact {
+      border-top: 1px solid var(--border-soft);
+      padding-bottom: 70px;
+    }
+
+    .contact-inner {
+      border-radius: 28px;
+      padding: 26px 24px 26px;
+      border: 1px solid rgba(209, 178, 107, 0.5);
+      background: radial-gradient(circle at top left, rgba(209, 178, 107, 0.22), rgba(5, 5, 9, 0.96));
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .contact-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .contact-sub {
+      font-size: 0.9rem;
+      color: #2b210f;
+      max-width: 23rem;
+      line-height: 1.6;
+    }
+
+    .contact-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 16px;
+      font-size: 0.82rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field label {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.74rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      background: rgba(5, 5, 9, 0.2);
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 9px 14px;
+      color: #f7f3ea;
+      font-family: inherit;
+      font-size: 0.82rem;
+      outline: none;
+    }
+
+    .field textarea {
+      border-radius: 18px;
+      min-height: 72px;
+      resize: vertical;
+      grid-column: 1 / -1;
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: rgba(247, 243, 234, 0.45);
+    }
+
+    .contact-actions {
+      margin-top: 4px;
+      display: flex;
+      justify-content: flex-end;
+      grid-column: 1 / -1;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 18px 0 26px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-inner span strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .residences-grid,
+      .amenities-grid,
+      .gallery-grid,
+      .contact-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero {
+        padding-top: 26px;
+      }
+
+      .hero-image-wrap {
+        order: -1;
+      }
+
+      .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .contact-form {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      header {
+        backdrop-filter: blur(14px);
+      }
+
+      .nav {
+        gap: 10px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-title {
+        font-size: 2.2rem;
+      }
+
+      .highlight-strip {
+        border-radius: 22px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        width: min(100% - 30px, 480px);
+      }
+      .hero {
+        padding-bottom: 50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header id="top">
+      <div class="container nav">
+        <div class="brand">
+          <div class="brand-mark">A</div>
+          <div>
+            <div>GODREJ'S AURUM</div>
+            <span>South Main Road · Koregaon Park · Pune</span>
+          </div>
+        </div>
+
+        <nav class="nav-links">
+          <a href="#residences">Residences</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#location">Location</a>
+          <a href="#contact">Private Preview</a>
+        </nav>
+
+        <a href="#contact" class="nav-cta">
+          Schedule Preview
+          <span>➝</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-kicker">Ultra Luxury, Curated For The Few</div>
+            <h1 class="hero-title">
+              Twin towers of
+              <span>rarefied living</span>
+              on South Main Road, Koregaon Park.
+            </h1>
+            <p class="hero-subtitle">
+              Godrej's Aurum is an exclusive address of just 140 sky residences,
+              crafted to bring hotel-grade indulgence and quiet, centralised comfort
+              into everyday life in Pune’s most coveted neighbourhood.
+            </p>
+
+            <div class="hero-badges">
+              <div class="badge">35-storey twin towers</div>
+              <div class="badge">Only 2 residences per floor</div>
+              <div class="badge">3 &amp; 4 BHK sky homes</div>
+            </div>
+
+            <div class="hero-actions">
+              <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                Register For A Private Preview
+              </button>
+              <button class="btn-ghost" onclick="document.getElementById('residences').scrollIntoView({behavior:'smooth'})">
+                Explore The Towers
+              </button>
+            </div>
+
+            <div class="hero-meta">
+              <div>
+                <strong>3 BHK · 5,000 sq.ft.</strong>
+                From ₹25 Cr*
+              </div>
+              <div>
+                <strong>4 BHK · 6,500 sq.ft.</strong>
+                From ₹35 Cr*
+              </div>
+              <div>
+                <strong>140 Residences</strong>
+                70 homes in each tower
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap">
+            <img src="/mnt/data/WhatsApp Image 2025-11-22 at 3.38.57 AM.jpeg" alt="Godrej's Aurum – Luxury Apartments in Koregaon Park, Pune" />
+            <div class="hero-tag">
+              <span class="hero-tag-dot"></span>
+              <span>Actual architectural visualisation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Residences -->
+      <section id="residences" class="residences">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">The Residences</div>
+              <h2 class="section-title">Two Towers. One Statement of Intent.</h2>
+            </div>
+            <p class="section-sub">
+              With only two expansive residences per level, every home at Aurum enjoys
+              sweeping views, cross-ventilation and the privacy of a true sky villa.
+            </p>
+          </div>
+
+          <div class="residences-grid">
+            <article class="res-card">
+              <div class="res-label">Tower I · 3 BHK Residences</div>
+              <h3 class="res-name">Aurum Residences</h3>
+              <p class="res-tagline">
+                5,000 sq.ft. 3 BHK residences designed as lateral sky homes,
+                ideal for families that entertain intimately yet live expansively.
+              </p>
+
+              <div class="res-meta">
+                <div>
+                  <span>Floors</span>
+                  <strong>35 levels</strong>
+                </div>
+                <div>
+                  <span>Residences</span>
+                  <strong>70 exclusive homes</strong>
+                </div>
+                <div>
+                  <span>Configuration</span>
+                  <strong>3 BHK · 5,000 sq.ft.</strong>
+                </div>
+                <div>
+                  <span>Price</span>
+                  <strong>From ₹25 Crore*</strong>
+                </div>
+              </div>
+
+              <p class="res-price">
+                <strong>Grand suites, private decks and curated interior shells</strong>
+                ready for high-profile interior designing as per your signature aesthetic.
+              </p>
+              <p class="res-note">
+                Floor-to-ceiling glazing, secure private lift lobbies and
+                centralised air-conditioning make every day feel like a stay at a
+                five-star residence.
+              </p>
+
+              <div class="res-pill-row">
+                <div class="pill">2 residences per floor</div>
+                <div class="pill">Centralised AC</div>
+                <div class="pill">Designer-ready layouts</div>
+              </div>
+            </article>
+
+            <article class="res-card">
+              <div class="res-label">Tower II · 4 BHK Residences</div>
+              <h3 class="res-name">Aurum Signature</h3>
+              <p class="res-tagline">
+                6,500 sq.ft. 4 BHK residences for those who require boardroom-worthy
+                lounges, signature dining and suites for every member of the family.
+              </p>
+
+              <div class="res-meta">
+                <div>
+                  <span>Floors</span>
+                  <strong>35 levels</strong>
+                </div>
+                <div>
+                  <span>Residences</span>
+                  <strong>70 signature homes</strong>
+                </div>
+                <div>
+                  <span>Configuration</span>
+                  <strong>4 BHK · 6,500 sq.ft.</strong>
+                </div>
+                <div>
+                  <span>Price</span>
+                  <strong>From ₹35 Crore*</strong>
+                </div>
+              </div>
+
+              <p class="res-price">
+                <strong>Corner-to-corner frontage and deep decks</strong>
+                for long views over Koregaon Park and beyond, with seamless
+                smart-home readiness for bespoke automation.
+              </p>
+              <p class="res-note">
+                Dedicated service zones, staff quarters and back-of-house planning
+                allow hosting on a truly grand scale without ever disturbing the calm
+                of your private quarters.
+              </p>
+
+              <div class="res-pill-row">
+                <div class="pill">Sky-villa scale</div>
+                <div class="pill">Private decks</div>
+                <div class="pill">Staff &amp; service zones</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Amenities -->
+      <section id="amenities" class="amenities">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">Services &amp; Amenities</div>
+              <h2 class="section-title">Hotel-Grade Indulgence, Every Day.</h2>
+            </div>
+            <p class="section-sub">
+              Beyond architecture, Aurum is defined by its services – crafted to free
+              your time, quieten the day and elevate the rituals of living well.
+            </p>
+          </div>
+
+          <div class="amenities-grid">
+            <article class="amenity-card">
+              <div class="amenity-chip">Arrival &amp; Mobility</div>
+              <div class="amenity-title">Chauffeured Service</div>
+              <p>
+                On-call chauffeur services from the porte-cochère ensure that every
+                arrival and departure is effortless – be it an early-morning airport
+                dash or a late-night return from the club.
+              </p>
+            </article>
+
+            <article class="amenity-card">
+              <div class="amenity-chip">Culinary</div>
+              <div class="amenity-title">Chef On Call</div>
+              <p>
+                Entertain without the stress. A curated network of chefs on call can
+                design bespoke menus for intimate family dinners or full-scale soirées
+                in the comfort of your residence.
+              </p>
+            </article>
+
+            <article class="amenity-card">
+              <div class="amenity-chip">Family &amp; Care</div>
+              <div class="amenity-title">In-House Daycare</div>
+              <p>
+                Thoughtfully designed daycare spaces within the development provide
+                safe, supervised environments for children – so that workdays remain
+                calm and guilt-free.
+              </p>
+            </article>
+
+            <article class="amenity-card">
+              <div class="amenity-chip">Sustainability</div>
+              <div class="amenity-title">EV Charging Centres</div>
+              <p>
+                Multiple EV charging bays in the parking podium support your entire
+                electric fleet, future-proofing your lifestyle while keeping it
+                responsibly green.
+              </p>
+            </article>
+
+            <article class="amenity-card">
+              <div class="amenity-chip">Design</div>
+              <div class="amenity-title">High-Profile Interiors</div>
+              <p>
+                Shell-and-core homes ready for collaboration with leading interior
+                designers, with structural planning and service distribution optimised
+                for bespoke luxury fit-outs.
+              </p>
+            </article>
+
+            <article class="amenity-card">
+              <div class="amenity-chip">Comfort</div>
+              <div class="amenity-title">Centralised Air-Conditioning</div>
+              <p>
+                Quiet, centralised AC for every residence maintains a perfectly
+                balanced atmosphere throughout your home, with discreet vents and no
+                visual clutter.
+              </p>
+            </article>
+          </div>
+
+          <div class="highlight-strip">
+            <span>Concierge-like living · Curated services · A truly peaceful urban sanctuary</span>
+            <span>Godrej's Aurum · Koregaon Park</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location / Gallery -->
+      <section id="location">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">Location</div>
+              <h2 class="section-title">South Main Road, Koregaon Park.</h2>
+            </div>
+            <p class="section-sub">
+              A rare land parcel on South Main Road places Aurum at the epicentre of
+              Pune’s most desirable dining, culture and business circles.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <div class="gallery-card">
+              <img src="/mnt/data/WhatsApp Image 2025-11-22 at 3.38.57 AM.jpeg" alt="Twin luxury towers of Godrej's Aurum on South Main Road, Koregaon Park" />
+              <div class="gallery-caption">Twilight view · Godrej's Aurum</div>
+            </div>
+
+            <aside class="location-card">
+              <p>
+                Step out to tree-lined avenues, iconic restaurants, boutiques and clubs,
+                while remaining minutes away from business districts and the airport.
+              </p>
+
+              <ul>
+                <li>Prime frontage on South Main Road, Koregaon Park</li>
+                <li>Quick access to high-end dining, galleries and clubs</li>
+                <li>Convenient connectivity to business hubs across Pune</li>
+                <li>Short drive to Pune International Airport</li>
+              </ul>
+
+              <p style="margin-top: 16px; font-size: 0.8rem; color: var(--text-muted);">
+                At Aurum, you live inside Koregaon Park – not on its fringes – with a
+                rare blend of privacy and immediate access to everything that matters.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / CTA -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <div class="contact-inner">
+            <div>
+              <div class="contact-title">Reserve Your Private Preview.</div>
+              <p class="contact-sub">
+                Share a few details and our dedicated relationship team will connect
+                with you to schedule a personalised walkthrough of Godrej's Aurum.
+              </p>
+            </div>
+
+            <form class="contact-form">
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input id="name" type="text" placeholder="Enter your name" />
+              </div>
+
+              <div class="field">
+                <label for="phone">Contact Number</label>
+                <input id="phone" type="tel" placeholder="+91 -" />
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@example.com" />
+              </div>
+
+              <div class="field">
+                <label for="interest">Preferred Residence</label>
+                <select id="interest">
+                  <option value="">Select configuration</option>
+                  <option>3 BHK · 5,000 sq.ft. · From ₹25 Cr</option>
+                  <option>4 BHK · 6,500 sq.ft. · From ₹35 Cr</option>
+                  <option>Open to both</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="city">City of Residence</label>
+                <input id="city" type="text" placeholder="Mumbai / Pune / Other" />
+              </div>
+
+              <div class="field">
+                <label for="timeline">Purchase Timeline</label>
+                <select id="timeline">
+                  <option value="">Select</option>
+                  <option>Immediately</option>
+                  <option>0 – 3 months</option>
+                  <option>3 – 6 months</option>
+                  <option>6+ months</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message">Any specific requirements?</label>
+                <textarea id="message" placeholder="Penthouse preference, combining units, bespoke interiors, etc."></textarea>
+              </div>
+
+              <div class="contact-actions">
+                <button type="submit" class="btn-primary">
+                  Submit Enquiry
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <span>© Godrej's Aurum, Koregaon Park, Pune. All rights reserved.</span>
+        <span><strong>3 BHK from ₹25 Cr*</strong> · <strong>4 BHK from ₹35 Cr*</strong></span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
